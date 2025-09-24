@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="4" passed="4" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-09-24T22:08:11 IST" name="PetSuite" finished-at="2025-09-24T22:08:28 IST" duration-ms="16594">
+    <groups>
+    </groups>
+    <test started-at="2025-09-24T22:08:11 IST" name="Pet Tests" finished-at="2025-09-24T22:08:28 IST" duration-ms="16594">
+      <class name="api.tests.UserTestsPropertiesFile">
+        <test-method is-config="true" signature="setupData()[pri:0, instance:api.tests.UserTestsPropertiesFile@158da8e]" started-at="2025-09-24T22:08:12 IST" name="setupData" finished-at="2025-09-24T22:08:13 IST" duration-ms="1505" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setupData -->
+        <test-method signature="testPostUser()[pri:1, instance:api.tests.UserTestsPropertiesFile@158da8e]" started-at="2025-09-24T22:08:13 IST" name="testPostUser" finished-at="2025-09-24T22:08:18 IST" duration-ms="5097" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testPostUser -->
+        <test-method signature="testGetByUserName()[pri:2, instance:api.tests.UserTestsPropertiesFile@158da8e]" started-at="2025-09-24T22:08:18 IST" name="testGetByUserName" finished-at="2025-09-24T22:08:20 IST" depends-on-methods="api.tests.UserTestsPropertiesFile.testPostUser" duration-ms="1615" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testGetByUserName -->
+        <test-method signature="testUpdateByUserName()[pri:3, instance:api.tests.UserTestsPropertiesFile@158da8e]" started-at="2025-09-24T22:08:20 IST" name="testUpdateByUserName" finished-at="2025-09-24T22:08:23 IST" depends-on-methods="api.tests.UserTestsPropertiesFile.testGetByUserName" duration-ms="3153" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testUpdateByUserName -->
+        <test-method signature="testDeleteUser()[pri:4, instance:api.tests.UserTestsPropertiesFile@158da8e]" started-at="2025-09-24T22:08:23 IST" name="testDeleteUser" finished-at="2025-09-24T22:08:28 IST" depends-on-methods="api.tests.UserTestsPropertiesFile.testUpdateByUserName" duration-ms="4732" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testDeleteUser -->
+      </class> <!-- api.tests.UserTestsPropertiesFile -->
+    </test> <!-- Pet Tests -->
+  </suite> <!-- PetSuite -->
+</testng-results>
